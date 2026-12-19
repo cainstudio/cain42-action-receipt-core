@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68","wheel"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "cain42-action-receipt-core"
+version = "0.1.0"
+description = "Action Receipt Core: hash-chained action/decision receipts with verify and replay (open-core)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text="Apache-2.0"}
+authors = [{name="FIRME AI CORPORATION"}]
+dependencies = []
+[tool.setuptools]
+package-dir = {"" = "src"}
+[tool.setuptools.packages.find]
+where = ["src"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
