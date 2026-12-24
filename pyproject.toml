@@ -3,7 +3,7 @@ requires = ["setuptools>=68","wheel"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "cain42-action-receipt-core"
-version = "0.1.0"
+version = "0.2.0"
 description = "Action Receipt Core: hash-chained action/decision receipts with verify and replay (open-core)."
 readme = "README.md"
 requires-python = ">=3.10"
